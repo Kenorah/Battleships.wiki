@@ -2,7 +2,7 @@ _**For Kevin to do**_
 
 
 * 
-Images
+**Images**
 
 Main menu
 
@@ -15,7 +15,7 @@ End screen
 
 
 
-Audio
+**Audio**
 
 Background music
 
