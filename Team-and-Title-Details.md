@@ -1,5 +1,3 @@
-# SWE20001 - Software Development Project 1: Tools and Practices
-
 #Battleships
 
 ## Tutorial Details
