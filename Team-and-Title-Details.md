@@ -1,5 +1,3 @@
-Written by: Matthew Siliwan (101504749)
-
 # Game Name: Battleships
 
 ## Tutorial Details
@@ -14,3 +12,6 @@ Written by: Matthew Siliwan (101504749)
 3. Jacob Kennedy-Amor (101156690)
 4. Pengyu Chen (101073993)
 
+
+***
+_Written by: Matthew Siliwan (101504749)_
