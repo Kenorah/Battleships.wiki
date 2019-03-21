@@ -7,8 +7,8 @@ Tutor: Mohan Baruwal Chhetri
 Team Number: 1
 
 ### Team Members
-Matthew Siliwan (101504749)
-Michael Liu (102120353)
-Jacob Kennedy-Amor (101156690)
-Pengyu Chen (101073993)
+1. Matthew Siliwan (101504749)
+2. Michael Liu (102120353)
+3. Jacob Kennedy-Amor (101156690)
+4. Pengyu Chen (101073993)
 
