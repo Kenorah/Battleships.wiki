@@ -14,4 +14,4 @@ A small splash screen will indicate the winner and/or loser of the game.
 A list of the group and what they worked on will be listed.
 
 ***
-_by Jacob_
+_Written by: Jacob Kennedy-Amor (101156690)_
