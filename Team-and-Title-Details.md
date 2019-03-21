@@ -1,10 +1,12 @@
 # SWE20001 - Software Development Project 1: Tools and Practices
 
-## Battleships
+#Battleships
 
-Lab: Thursday 12.30
-Tutor: Mohan Baruwal Chhetri
-Team Number: 1
+## Tutorial Details
+
+* Lab: Thursday 12.30
+* Tutor: Mohan Baruwal Chhetri
+* Team Number: 1
 
 ### Team Members
 1. Matthew Siliwan (101504749)
