@@ -1,5 +1,3 @@
-_**For Jacob to do**_
-
 # Main Menu
 The main menu will contain the game logo and will contain have four separate buttons to direct the player to the main game, options, credits and closing the game.
 
@@ -14,3 +12,6 @@ A small splash screen will indicate the winner and/or loser of the game.
 
 # Closing Credits
 A list of the group and what they worked on will be listed.
+
+***
+_by Jacob_
