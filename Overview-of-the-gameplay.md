@@ -1,3 +1,5 @@
+Written by: Matthew Siliwan (101504749)
+
 # Description
 
 Battleships is a simple and strategic turn-based game which consists of 2 players. The goal of the game is to destroy your opponent's fleet(six ships) without sinking your own fleet.
