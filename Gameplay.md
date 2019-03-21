@@ -1,4 +1,4 @@
-**# Starting a new game:**
+# Starting a new game:
 ***
 
 Each player plays on two grids with five ships of different sizes. The ships are placed on one grid, and on the other all the hit and miss indicators are displayed. At the start of the game each player arranges where the ships are placed in the primary grid. The ships can only be placed vertically and horizontally but cannot be placed diagonally or on top of another ship. 
