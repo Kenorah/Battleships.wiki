@@ -1,6 +1,6 @@
 Written by: Matthew Siliwan (101504749)
 
-# Battleships
+# Game Name: Battleships
 
 ## Tutorial Details
 
