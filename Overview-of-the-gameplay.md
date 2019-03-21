@@ -1,5 +1,3 @@
-Written by: Matthew Siliwan (101504749)
-
 # Description
 
 Battleships is a simple and strategic turn-based game which consists of 2 players. The goal of the game is to destroy your opponent's fleet(six ships) without sinking your own fleet.
@@ -17,3 +15,7 @@ The game would use a 8-bit visual style.
 The game would be able to generate various following audio effects, such as:
 * A stock explosion sound effect whenever a player manages to hit the opponent's ship.
 * A victory music track when one player defeats their opponent (similar to Final Fantasy's Victory Fanfare)
+
+
+***
+_Written by: Matthew Siliwan (101504749)_
