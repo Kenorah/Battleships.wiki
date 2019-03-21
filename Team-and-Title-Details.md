@@ -1,3 +1,5 @@
+Written by: Matthew Siliwan (101504749)
+
 # Battleships
 
 ## Tutorial Details
