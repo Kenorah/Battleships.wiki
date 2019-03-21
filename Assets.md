@@ -1,6 +1,3 @@
-``_**For Kevin to do**_
-
-
 * 
 **Images**
 
