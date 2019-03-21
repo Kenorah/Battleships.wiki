@@ -1,5 +1,3 @@
-_**For Jacob to do**_
-
 # Main Menu
 The main menu will have four separate buttons to direct the player to the main game, options, credits and closing the game.
 
@@ -14,3 +12,7 @@ Will contain 3 buttons to allow players to restart, return to the main menu, or 
 
 # Closing Credits
 Will have a button to allow the player to return back to the main menu.
+
+
+***
+_by Jacob_
