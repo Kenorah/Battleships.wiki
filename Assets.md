@@ -1,31 +1,30 @@
-* 
-**Images**
+# Images
 
-Main menu
+* Main menu
 
-Boards
+* Boards
 
-Ships
+* Ships
 
-End screen
-
+* End screen
 
 
 
-**Audio**
 
-Background music
+## Audio
 
-Hit sound
+* Background music
 
-Water hit sound
+* Hit sound
 
-Winner sound
+* Water hit sound
 
-Loser sound
+* Winner sound
 
-Error sound
+* Loser sound
 
+* Error sound
 
 ***
+
 _Written by: Pengyu Chen (101073993)_
