@@ -2,4 +2,4 @@ Each player plays on two grids with five ships of different sizes. The ships are
 
 
 ***
-Michael Liu - 102120353
+_Michael Liu - 102120353_
