@@ -21,9 +21,9 @@
 
 * Responsible for controlling the game, managing user input, and displaying the current state of the game
 * Each method has been documented via comments, but there are some redundant information in the following methods:
-1. CurrentState method - information regarding what the method returns already documented in <summary>, repeated in <returns> (line 23)
-2. HumanPlayer method - information regarding what the method returns already documented in <summary>, repeated in <returns> (line 34)
-3. ComputerPlayer method - information regarding what the method returns already documented in <summary>, repeated in <returns> (line 45)
+1. CurrentState method - information regarding what the method returns already documented in summary, repeated in <returns> (line 23)
+2. HumanPlayer method - information regarding what the method returns already documented in summary, repeated in returns (line 34)
+3. ComputerPlayer method - information regarding what the method returns already documented in summary, repeated in returns (line 45)
 * There are some methods that have not been commented, so it clarity may be an issue
 1. PlayHitSequence method - Line 112
 2. PlayMissSequence method - Line 122
@@ -89,7 +89,7 @@
 5.	Message
 6.	DrawMessage
 7.	DrawBackground
-* There are some redundant information in Message method: information regarding what the method returns already documented in <summary>, repeated in <returns> (line 179)
+* There are some redundant information in Message method: information regarding what the method returns already documented in summary, repeated in returns (line 179)
 * After converting to C#, we might consider adding documentation for the following methods:
 1.	DrawAnimationSequence * line 263
 2.	DrawAnimations * line 257
