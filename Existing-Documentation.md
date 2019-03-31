@@ -65,3 +65,35 @@
 
 ## GameState.vb
 
+* Represents the state of gameplay in Battleships. This is used to control the actions and view displayed to the player. 
+* Each method has been documented properly via comments
+
+## HighScoreController.vb
+
+* Controls displaying and collecting high score data 
+* Each method has been documented properly via comments
+
+## MenuController.vb
+
+* Handles the drawing and user interactions from the menus in the game. (include the main menu, game menu and settings menu.)
+* Each method has been documented properly via comments
+
+## UtilityFunctions.vb
+
+* Includes a number of utility methods of drawing and interacting with the mouse.
+* Only 7 methods has been documented via comments, those are
+1.	IsMouseInRectangle
+2.	DrawField
+3.	DrawSmallField
+4.	DrawCustomField
+5.	Message
+6.	DrawMessage
+7.	DrawBackground
+* There are some redundant information in Message method: information regarding what the method returns already documented in <summary>, repeated in <returns> (line 179)
+* After converting to C#, we might consider adding documentation for the following methods:
+1.	DrawAnimationSequence * line 263
+2.	DrawAnimations * line 257
+3.	UpdateAnimations * line 242
+4.	AddAnimation * line224
+5.	AddSplash * line218
+6.	AddExplosion* line214
