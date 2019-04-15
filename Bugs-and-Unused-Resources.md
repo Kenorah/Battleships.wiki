@@ -4,6 +4,8 @@
 
 2. Selecting the UpDown button results in the LeftRight button being highlighted instead of the UpDown button.
 
+3. Clicking the Play button affects where the selected ship is placed.
+
 
 ## Errors and Bugs
 
