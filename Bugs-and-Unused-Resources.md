@@ -6,6 +6,8 @@
 
 3. Clicking the Play button affects where the selected ship is placed.
 
+4. High scores do not save when exiting the game.
+
 
 ## Errors and Bugs
 
