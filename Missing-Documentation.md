@@ -85,3 +85,17 @@ Draws the animation.
 
 **DrawAnimationSequence - line 263** <br/>
 Draws the animation sequence.
+
+
+# /battleships/src/model
+
+## Ship.vb
+
+**IsDestroyed – Line 119** <br/>
+Whether a ship is destroyed.
+
+**Direction – Line73** <br/>
+Gets the direction of the ship.
+
+**Column – Line 67** <br/>
+Gets the column location of the ship.
